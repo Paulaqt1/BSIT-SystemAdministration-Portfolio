@@ -4,7 +4,7 @@
 
 - **Name:** Paula Babaan
 - **Course:** Bachelor of Science in Information Technology (BSIT)
-- **Section:**BSIT 4-B
+- **Section:** BSIT 4-B
 - **Date:** August 8, 2026
 
 # Objectives
@@ -23,17 +23,17 @@
 The following software and tools were installed and configured for the course:
 
 - Git
-- Github Desktop
+- GitHub Desktop
 - Visual Studio Code
 - Ubuntu
-- Virtual Box
+- VirtualBox
 
 # Professional Accounts
 
 The following professional accounts were created or configured:
 
 - **GitHub:** https://github.com/Paulaqt1/BSIT-SystemAdministration-Portfolio
-- **Email:** _paularyza@gmail.com   
+- **Email:** _paularyza@gmail.com
 - **LinkedIn:** https://www.linkedin.com/in/babaan-paula-ryza-908658428/
 
 The GitHub repository used for my professional portfolio is:
@@ -44,42 +44,29 @@ The GitHub repository used for my professional portfolio is:
 
 ## Git Installation
 
-_Insert screenshot of the Git installation or Git Bash setup here._
+![Git Installation](software/git_installation.png)
 
-![Git Installation](screenshots/git_installation.png)
+## GitHub Desktop Installation
 
-## Github Desktop Installation
-
-_Insert screenshot of the Git installation or Git Bash setup here._
-
-![Github Desktop Installation](screenshots/githubd_installation.png)
+![GitHub Desktop Installation](software/github_desktop_installation.png)
 
 ## Ubuntu Installation
 
-_Insert screenshot of the Git installation or Git Bash setup here._
-
-![Ubuntu Installation](screenshots/ubuntu_installation.png)
+![Ubuntu Installation](software/ubuntu_installation.png)
 
 ## VirtualBox Installation
 
-_Insert screenshot of the Git installation or Git Bash setup here._
-
-![VirtualBox Installation](screenshots/virtuabox_installation.png)
+![VirtualBox Installation](software/virtualbox_installation.png)
 
 ## Visual Studio Code Installation
 
-_Insert screenshot of the Visual Studio Code installation here._
-
-![Visual Studio Code](screenshots/vscode_installation.png)
+![Visual Studio Code Installation](software/visual_studio_code_installation.png)
 
 ## GitHub Account
-
-_Insert screenshot of my GitHub profile here._
 
 ![GitHub Profile](accounts/github_profile.png)
 
 ## LinkedIn Account
-
 
 ![LinkedIn Profile](accounts/linkedin_profile.png)
 
@@ -105,14 +92,18 @@ I solved this by creating separate folders for each week and organizing the file
 
 # Reflection
 
-## Conclusion
+Week 1 gave me an opportunity to understand the importance of preparing a professional working environment before starting technical activities. At first, setting up different software and accounts seemed like a simple task, but I realized that each tool has an important purpose in my development as an Information Technology student. Installing Git, GitHub Desktop, Visual Studio Code, Ubuntu, and VirtualBox helped me become more familiar with the tools that I will use throughout the course.
 
-Week 1 marked the beginning of my journey in the System Administration course by helping me build a professional working environment. Throughout this week, I successfully installed and configured the essential software and tools required for the course, including Git, Visual Studio Code, XAMPP, and other applications. I also created and organized my professional accounts, particularly my GitHub account, which will serve as the main platform for storing and managing my projects throughout the semester.
+I also learned that Git and GitHub are not only used for uploading files. They can help me properly manage my projects, track changes, and keep my work organized. During the repository setup, I experienced a Git push error because the remote repository already contained files. Although the error was confusing at first, troubleshooting the problem helped me understand how local and remote repositories work. I also learned the importance of checking the current branch and remote repository before pushing changes.
 
-One of the most valuable lessons I learned was the importance of proper organization and documentation. Creating a structured repository with separate folders for weekly activities and maintaining a detailed README file made it easier to keep track of my work. I also became more familiar with Git and GitHub, learning how to create repositories, commit changes, and upload files. Although I encountered a few challenges during the setup process, such as configuring Git and organizing my project files, I was able to resolve them by following documentation, troubleshooting the issues, and practicing the commands until I understood them.
+Another important lesson I learned was the value of documentation. Organizing my activities into separate folders and adding screenshots makes it easier to review my progress and show the work I completed. Creating a professional GitHub repository also encouraged me to take my projects more seriously because my work can be viewed and evaluated as part of my portfolio.
 
-This week's activities strengthened my understanding of how professional developers and system administrators prepare their working environment before starting a project. I realized that investing time in setting up the right tools and maintaining organized documentation can improve productivity and reduce future problems. Overall, Week 1 provided a solid foundation for the rest of the course and increased my confidence in using industry-standard tools. I look forward to applying these skills in future activities and continuously improving my technical knowledge and professional development.
+Overall, Week 1 helped me develop not only technical skills but also better habits in organization, documentation, troubleshooting, and project management. I learned that small preparation steps can make future activities easier and more organized. This experience gave me more confidence in using development tools and motivated me to continue improving my skills throughout the semester.
+
+Week 1 provided a strong foundation for my System Administration course. I successfully prepared my working environment, installed the required software, organized my professional accounts, and created my GitHub portfolio repository. The challenges I encountered also gave me opportunities to practice troubleshooting and understand Git and GitHub better.
+
+The activities completed this week will be useful for the upcoming weeks because I now have an organized environment where I can store and document my projects. I look forward to applying what I learned in the next activities and continuing to develop my technical and professional skills.
 
 # References
 
-- [My Online Portfolio](https://onlineportfolio-paula.netlify.app/)
+- **My Online Portfolio:** https://onlineportfolio-paula.netlify.app/
