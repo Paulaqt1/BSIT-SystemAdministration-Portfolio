@@ -44,7 +44,7 @@ The GitHub repository used for my professional portfolio is:
 
 ## Git Installation
 
-![Git Installation](software/git_installation.png)
+![Git Installation](sreenshots/git_installation.png)
 
 ## GitHub Desktop Installation
 
