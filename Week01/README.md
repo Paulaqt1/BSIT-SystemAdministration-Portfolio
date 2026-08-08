@@ -46,42 +46,42 @@ The GitHub repository used for my professional portfolio is:
 
 _Insert screenshot of the Git installation or Git Bash setup here._
 
-![Git Installation](screenshots/git_installation.jpg)
+![Git Installation](screenshots/git_installation.png)
 
 ## Github Desktop Installation
 
 _Insert screenshot of the Git installation or Git Bash setup here._
 
-![Github Desktop Installation](screenshots/githubd_installation.jpg)
+![Github Desktop Installation](screenshots/githubd_installation.png)
 
 ## Ubuntu Installation
 
 _Insert screenshot of the Git installation or Git Bash setup here._
 
-![Ubuntu Installation](screenshots/ubuntu_installation.jpg)
+![Ubuntu Installation](screenshots/ubuntu_installation.png)
 
 ## VirtualBox Installation
 
 _Insert screenshot of the Git installation or Git Bash setup here._
 
-![VirtualBox Installation](screenshots/virtuabox_installation.jpg)
+![VirtualBox Installation](screenshots/virtuabox_installation.png)
 
 ## Visual Studio Code Installation
 
 _Insert screenshot of the Visual Studio Code installation here._
 
-![Visual Studio Code](screenshots/vscode_installation.jpg)
+![Visual Studio Code](screenshots/vscode_installation.png)
 
 ## GitHub Account
 
 _Insert screenshot of my GitHub profile here._
 
-![GitHub Profile](accounts/github_profile.jpg)
+![GitHub Profile](accounts/github_profile.png)
 
 ## LinkedIn Account
 
 
-![LinkedIn Profile](accounts/linkedin_profile.jpg)
+![LinkedIn Profile](accounts/linkedin_profile.png)
 
 # Challenges Encountered
 
