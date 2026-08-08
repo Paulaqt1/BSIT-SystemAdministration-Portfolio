@@ -32,7 +32,7 @@ The following software and tools were installed and configured for the course:
 
 The following professional accounts were created or configured:
 
-- **GitHub:** https://github.com/Paulaqt1/BSIT-SystemAdministration-Portfolio
+- **GitHub:** https://github.com/Paulaqt1
 - **Email:** _paularyza@gmail.com
 - **LinkedIn:** https://www.linkedin.com/in/babaan-paula-ryza-908658428/
 
@@ -44,7 +44,7 @@ The GitHub repository used for my professional portfolio is:
 
 ## Git Installation
 
-![Git Installation](sreenshot/git_installation.png)
+![Git Installation](screenshot/git_installation.png)
 
 ## GitHub Desktop Installation
 
