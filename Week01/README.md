@@ -48,7 +48,7 @@ The GitHub repository used for my professional portfolio is:
 
 ## GitHub Desktop Installation
 
-![GitHub Desktop Installation](screenshot/github_desktop_installation.png)
+![GitHub Desktop Installation](screenshot/githubd_installation.png)
 
 ## Ubuntu Installation
 
@@ -56,11 +56,11 @@ The GitHub repository used for my professional portfolio is:
 
 ## VirtualBox Installation
 
-![VirtualBox Installation](software/virtualbox_installation.png)
+![VirtualBox Installation](screenshot/virtualbox_installation.png)
 
 ## Visual Studio Code Installation
 
-![Visual Studio Code Installation](screenshot/visual_studio_code_installation.png)
+![Visual Studio Code Installation](screenshot/vscode_installation.png)
 
 ## GitHub Account
 
