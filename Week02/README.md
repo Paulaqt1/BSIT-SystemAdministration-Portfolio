@@ -64,7 +64,7 @@ This project presents an Enterprise Infrastructure Planning proposal for **LeafT
 
 # Embedded Network Diagram
 
-![LeafTech Network Topology](Week02/diagram/LeafTech-Network-Topology.png)
+![LeafTech Network Topology](diagram/LeafTech-Network-Topology.png)
 
 ---
 # Technologies Used
