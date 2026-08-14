@@ -64,7 +64,7 @@ This project presents an Enterprise Infrastructure Planning proposal for **LeafT
 
 # Embedded Network Diagram
 
-After uploading your topology image to the repository, GitHub will display it automatically.
+.
 
 ```markdown
 ![LeafTech Network Topology](Week02/diagrams/LeafTech-Network-Topology.png)
